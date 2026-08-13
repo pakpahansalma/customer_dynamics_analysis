@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-Business Intelligence project untuk menganalisis dinamika customer PT Bakrie Pipe Industries periode 2020–2025 menggunakan Microsoft Excel.
+Business Intelligence project untuk menganalisis dinamika customer periode 2020–2025 menggunakan Microsoft Excel.
 
-Project ini mencakup proses data cleaning, validation, pembentukan Customer Master menggunakan Power Query, pengolahan Pivot Table, dan pembuatan interactive dashboard.
+Project ini mencakup proses data cleaning, data validation, pembentukan Customer Master menggunakan Power Query, pengolahan Pivot Table, dan pembuatan interactive dashboard.
 
 ## Objectives
 
@@ -17,20 +17,20 @@ Project ini mencakup proses data cleaning, validation, pembentukan Customer Mast
 
 ## Data Process
 
-Sales Team
-↓
-Raw Data
-↓
-Data Cleaning
-↓
-Validation
-↓
-Power Query
-↓
-Customer Master
-↓
-Pivot KPI & Pivot Grafik
-↓
+Sales Team  
+↓  
+Raw Data  
+↓  
+Data Cleaning  
+↓  
+Validation  
+↓  
+Power Query  
+↓  
+Customer Master  
+↓  
+Pivot KPI & Pivot Grafik  
+↓  
 Customer Dynamics Dashboard
 
 ## Tools
@@ -53,9 +53,14 @@ Customer Dynamics Dashboard
 | Pivot_Grafik | Data untuk visualisasi |
 | Dashboard | Customer Dynamics Dashboard |
 
-## Dashboard
+## Dashboard Preview
 
-![Customer Dynamics Dashboard](Customer_Dynamics_Analysis_DDashboard.png)
+![Customer Dynamics Dashboard](Dashboard.jpg)
+
+## Project Files
+
+- [Excel Workbook](Customer_Dynamics_Analysis.xlsx)
+- [Dashboard PDF](Customer%20Dynamics%20Analysis%20Dashboard.pdf)
 
 ## Data Privacy
 
