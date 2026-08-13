@@ -53,9 +53,6 @@ Customer Dynamics Dashboard
 | Pivot_Grafik | Data untuk visualisasi |
 | Dashboard | Customer Dynamics Dashboard |
 
-## Dashboard Preview
-
-![Customer Dynamics Dashboard](Dashboard.jpg)
 
 ## Project Files
 
