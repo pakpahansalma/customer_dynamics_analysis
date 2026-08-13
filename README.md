@@ -55,7 +55,7 @@ Customer Dynamics Dashboard
 
 ## Dashboard
 
-![Customer Dynamics Dashboard](dashboard.png)
+![Customer Dynamics Dashboard](Customer_Dynamics_Analysis_DDashboard.png)
 
 ## Data Privacy
 
